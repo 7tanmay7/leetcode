@@ -407,6 +407,7 @@ contains solution all my leetcode questions
 | [0735-asteroid-collision](https://github.com/7tanmay7/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/7tanmay7/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/7tanmay7/leetcode/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0901-online-stock-span) |
 | [0937-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0937-online-stock-span) |
 | [0943-sum-of-subarray-minimums](https://github.com/7tanmay7/leetcode/tree/master/0943-sum-of-subarray-minimums) |
 | [1048-clumsy-factorial](https://github.com/7tanmay7/leetcode/tree/master/1048-clumsy-factorial) |
@@ -690,6 +691,7 @@ contains solution all my leetcode questions
 | [0703-kth-largest-element-in-a-stream](https://github.com/7tanmay7/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/7tanmay7/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/7tanmay7/leetcode/tree/master/0706-design-hashmap) |
+| [0901-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0901-online-stock-span) |
 | [0937-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0937-online-stock-span) |
 | [1582-design-browser-history](https://github.com/7tanmay7/leetcode/tree/master/1582-design-browser-history) |
 ## Monotonic Stack
@@ -702,6 +704,7 @@ contains solution all my leetcode questions
 | [0496-next-greater-element-i](https://github.com/7tanmay7/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/7tanmay7/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/7tanmay7/leetcode/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0901-online-stock-span) |
 | [0937-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0937-online-stock-span) |
 | [0943-sum-of-subarray-minimums](https://github.com/7tanmay7/leetcode/tree/master/0943-sum-of-subarray-minimums) |
 | [1628-count-submatrices-with-all-ones](https://github.com/7tanmay7/leetcode/tree/master/1628-count-submatrices-with-all-ones) |
@@ -711,6 +714,7 @@ contains solution all my leetcode questions
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/7tanmay7/leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/7tanmay7/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0901-online-stock-span) |
 | [0937-online-stock-span](https://github.com/7tanmay7/leetcode/tree/master/0937-online-stock-span) |
 | [1582-design-browser-history](https://github.com/7tanmay7/leetcode/tree/master/1582-design-browser-history) |
 ## Greedy
