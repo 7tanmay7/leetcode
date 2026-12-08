@@ -1,27 +1,33 @@
 class Solution {
 public:
-    vector<int> asteroidCollision(vector<int>& asteroids) {
-        vector<int> stack;
-        for (int a : asteroids) {
-            bool exploded = false;
-            // Handle left-moving asteroid collision
-            while (!stack.empty() && a < 0 && stack.back() > 0) {
-                if (stack.back() < -a) {
-                    stack.pop_back();
-                    continue; // Check for more collisions
-                } else if (stack.back() == -a) {
-                    stack.pop_back();
-                    exploded = true;
-                    break; // Both explode
-                } else {
-                    exploded = true;
-                    break; // Current asteroid explodes
+    vector<int> asteroidCollision(vector<int>& ast) {
+        int n = ast.size();
+        stack<int> s;
+        for(int i = 0; i < n; i++) {
+            if(ast[i] > 0 || s.empty()) {
+                s.push(ast[i]);
+            }
+            else {
+                while(!s.empty() and s.top() > 0 and s.top() < abs(ast[i])) {
+                    s.pop();
+                }
+                if(!s.empty() and s.top() == abs(ast[i])) {
+                    s.pop();
+                }
+                else {
+                    if(s.empty() || s.top() < 0) {
+                        s.push(ast[i]);
+                    }
                 }
             }
-            if (!exploded) {
-                stack.push_back(a);
-            }
         }
-        return stack;
+		// finally we are returning the elements which remains in the stack.
+		// we have to return them in reverse order.
+        vector<int> res(s.size());
+        for(int i = (int)s.size() - 1; i >= 0; i--) {
+            res[i] = s.top();
+            s.pop();
+        }
+        return res;
     }
 };
