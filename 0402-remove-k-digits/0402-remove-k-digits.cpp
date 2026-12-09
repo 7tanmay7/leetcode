@@ -1,28 +1,38 @@
 class Solution {
 public:
     string removeKdigits(string num, int k) {
-        vector<char> st;
-        for (char c : num) {
-            while (!st.empty() && k > 0 && st.back() > c) {
-                st.pop_back();
+        int n = num.size();
+        stack<char> st;
+
+        for(int i=0 ; i<n; i++){
+            while(!st.empty() && k >0 && (st.top() - '0')> (num[i] -'0')){
+                st.pop();
                 k--;
             }
-            st.push_back(c);
+            st.push(num[i]);
         }
 
-        // Remove from the end if k > 0
-        while (k > 0 && !st.empty()) {
-            st.pop_back();
+        while( k>0 && !st.empty()){
+            st.pop();
             k--;
         }
+        if(st.empty())
+        return "0";
 
-        // Build the result string
-        string result;
-        for (char c : st) {
-            if (result.empty() && c == '0') continue; // Skip leading zeros
-            result.push_back(c);
+        string res = "";
+        while(!st.empty()){
+            res.push_back(st.top());
+            st.pop();
         }
 
-        return result.empty() ? "0" : result;
+        while(!res.empty() && res.back() == '0'){
+            res.pop_back();
+        }
+        reverse(res.begin(), res.end());
+
+        if(res.empty())
+        return "0";
+
+        return res;
     }
 };
